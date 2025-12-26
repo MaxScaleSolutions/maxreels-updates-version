@@ -1,0 +1,14 @@
+{
+    "latestVersion": "2.2",
+    "releaseDate": "2025-12-26",
+    "downloadUrl": "https://example.com/MaxReels-v2.2.exe",
+    "changelog": [
+        "✅ Fix bug comment template {link}",
+        "✅ Multiple email backup system",
+        "✅ Threads comment spintax fix",
+        "✅ Daily usage auto-reset (VN timezone)",
+        "✅ JavaScript obfuscation support"
+    ],
+    "minVersion": "2.0",
+    "updateMessage": "Đã có phiên bản mới! Bạn có muốn tải về không?"
+}
